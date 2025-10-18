@@ -1,0 +1,107 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fonte padrão do corpo */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(145deg, #1f1f1f, #121212);
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container geral do jogo */
+.container {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+    max-width: 450px;
+    width: 90%;
+}
+
+/* Conteúdo interno alinhado verticalmente */
+.container__conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Informações do jogo centralizadas */
+.container__informacoes {
+    text-align: center;
+    width: 100%;
+}
+
+/* Título principal */
+.container__texto h1 {
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* Palavra "número secreto" com destaque azul */
+.container__texto-azul {
+    color: #00ffff;
+}
+
+/* Parágrafo explicativo */
+.texto__paragrafo {
+    font-size: 1.1rem;
+    color: #cccccc;
+    margin-bottom: 20px;
+}
+
+/* Campo de input para o chute */
+.container__input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 1.2rem;
+    text-align: center;
+    background-color: #ffffff;
+    color: #333333;
+    margin-bottom: 20px;
+}
+
+/* Container dos botões */
+.container__botoes {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Estilo dos botões */
+.container__botao {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background-color: #00bcd4;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Efeito ao passar o mouse nos botões */
+.container__botao:hover {
+    background-color: #0097a7;
+    transform: scale(1.05);
+}
+
+/* Estilo do botão desativado */
+#reiniciar[disabled] {
+    background-color: #555555;
+    cursor: not-allowed;
+    opacity: 0.6;
+}
